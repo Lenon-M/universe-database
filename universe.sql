@@ -89,7 +89,8 @@ CREATE TABLE public.galaxy (
     galaxy_id integer NOT NULL,
     name character varying(40) NOT NULL,
     diameter_in_light_years double precision NOT NULL,
-    age_in_milions_of_years integer
+    age_in_milions_of_years integer,
+    has_black_hole boolean
 );
 
 
@@ -282,12 +283,12 @@ INSERT INTO public.comet VALUES (3, 'Encke', false, 4.8, 3, 1);
 -- Data for Name: galaxy; Type: TABLE DATA; Schema: public; Owner: freecodecamp
 --
 
-INSERT INTO public.galaxy VALUES (1, 'Milky Way', 105700, 13600);
-INSERT INTO public.galaxy VALUES (2, 'Andromeda', 220000, 10000);
-INSERT INTO public.galaxy VALUES (3, 'Triangulum', 60000, 12000);
-INSERT INTO public.galaxy VALUES (4, 'Whirlpool', 76000, 400);
-INSERT INTO public.galaxy VALUES (5, 'Sombrero', 49000, 9000);
-INSERT INTO public.galaxy VALUES (6, 'Pinwheel', 170000, 13000);
+INSERT INTO public.galaxy VALUES (2, 'Andromeda', 220000, 10000, true);
+INSERT INTO public.galaxy VALUES (3, 'Triangulum', 60000, 12000, true);
+INSERT INTO public.galaxy VALUES (4, 'Whirlpool', 76000, 400, false);
+INSERT INTO public.galaxy VALUES (5, 'Sombrero', 49000, 9000, true);
+INSERT INTO public.galaxy VALUES (6, 'Pinwheel', 170000, 13000, true);
+INSERT INTO public.galaxy VALUES (1, 'Milky Way', 105700, 13600, true);
 
 
 --
